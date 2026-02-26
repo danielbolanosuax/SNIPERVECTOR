@@ -1,0 +1,12 @@
+alpaca-py
+boto3
+requests
+pandas
+pandas-ta
+tqdm
+apscheduler
+fastapi
+uvicorn
+lxml
+html5lib
+beautifulsoup4
